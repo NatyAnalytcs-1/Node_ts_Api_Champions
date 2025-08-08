@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "name": "Kylian Mbappé",
+    "club": "Paris Saint-Germain"
+  },
+  {
+    "id": 2,
+    "name": "Kevin De Bruyne",
+    "club": "Manchester City"
+ 
+  },
+  {
+    "id": 3,
+    "name": "Virgil van Dijk",
+    "club": "Liverpool"
+
+  },
+  {
+    "id": 4,
+    "name": "Thibaut Courtois",
+    "club": "Real Madrid"
+  },
+  {
+    "id": 5,
+    "name": "Jude Bellingham",
+    "club": "Real Madrid"
+
+    }
+  
+]
